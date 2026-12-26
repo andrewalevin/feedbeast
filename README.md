@@ -4,6 +4,8 @@
 [![PyPI Release](https://github.com/andrewalevin/feedbeast/actions/workflows/release-pypi.yml/badge.svg)](https://github.com/andrewalevin/feedbeast/actions/workflows/release-pypi.yml)
 [![PyPI](https://img.shields.io/pypi/v/feedbeast?logo=pypi&logoColor=white)](https://pypi.org/project/feedbeast/)
 
+https://github.com/andrewalevin/feedbeast
+
 **FeedBeast** is a lightweight Python library for collecting, managing, and consuming RSS news articles from multiple sources.
 
 It combines direct RSS feeds and Google News search queries, fetches them concurrently, removes duplicates, and maintains a thread-safe collection of articles sorted by publication date.
