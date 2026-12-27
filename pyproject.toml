@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "feedbeast"
-version = "0.1.15"
+version = "0.1.16"
 description = "Collect news URLs from Google News RSS and direct RSS/Atom feeds"
 readme = "README.md"
 requires-python = ">=3.11"
